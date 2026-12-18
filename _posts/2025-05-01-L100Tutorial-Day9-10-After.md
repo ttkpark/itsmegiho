@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Day 9 : Timer Interrupt"
+date: 2025-05-01
+categories: [rust_project]
+---
+
 # Day 9 : Timer Interrupt
 ## Day 6과 내용이 유사하다.
 

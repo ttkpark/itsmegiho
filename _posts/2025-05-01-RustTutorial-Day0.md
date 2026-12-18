@@ -1,3 +1,10 @@
+---
+layout: post
+title: "📘 STM32F1 기반 Rust 입문 교육과정 (14일 x 1시간)"
+date: 2025-05-01
+categories: [rust_project]
+---
+
 아주 중요하고 정확한 지적이야.  
 # 📘 STM32F1 기반 Rust 입문 교육과정 (14일 x 1시간)
 

@@ -1,22 +1,13 @@
-# main links
 main:
   - title: "홈"
     url: /
-  - title: "Fornerds"
-    url: /categories/Fornerds/
-  - title: "rust_project"
-    url: /categories/rust_project/
-  - title: "SFU_project"
+  - title: "위키"
+    url: /wiki/
+  - title: "시행착오"
+    url: /categories/trial/
+  - title: "SFU"
     url: /categories/SFU_project/
+  - title: "Rust"
+    url: /categories/rust_project/
   - title: "태그"
     url: /tags/
- # - title: "Quick-Start Guide"
- #   url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/

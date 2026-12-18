@@ -1,3 +1,10 @@
+---
+layout: post
+title: "📘 Day 11: Embassy 기반 Task 구조 실습"
+date: 2025-05-01
+categories: [rust_project]
+---
+
 [![Embedded Rust: running an embassy example on a STM32F411 microcontroller - YouTube](https://tse3.mm.bing.net/th?id=OIP.ivw878I7TnWkp1_PORwOJQHaEK&pid=Api)](https://www.youtube.com/watch?v=x_EuOvLXp_U)
 
 좋아! 이제 **Day 11**을 진행해보자.  

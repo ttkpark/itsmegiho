@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Rust on ESP32: From C++ to Memory-Safe Embedded Systems"
+date: 2025-04-28
+categories: [rust_project]
+---
+
 # Rust on ESP32: From C++ to Memory-Safe Embedded Systems
 ## A Comprehensive Course for Electrical Engineering Students
 

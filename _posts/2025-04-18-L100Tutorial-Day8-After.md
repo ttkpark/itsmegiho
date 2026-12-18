@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Interrupt of 외부 입력"
+date: 2025-04-18
+categories: [rust_project]
+---
+
 # Interrupt of 외부 입력
 
 ## 구현 사항

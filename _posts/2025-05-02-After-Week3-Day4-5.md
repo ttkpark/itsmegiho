@@ -1,3 +1,10 @@
+---
+layout: post
+title: "W3 D4 : 역할 분리"
+date: 2025-05-02
+categories: [SFU_project]
+---
+
 # W3 D4 : 역할 분리
 - 역할 분리
 - 방 목록 UI 기초
