@@ -9,5 +9,7 @@ main:
     url: /categories/SFU_project/
   - title: "Rust"
     url: /categories/rust_project/
+  - title: "로봇 논문"
+    url: /categories/robotics/
   - title: "태그"
     url: /tags/

@@ -1,0 +1,10 @@
+---
+title: "robotics"
+layout: categories
+permalink: /categories/robotics/
+taxonomy: category
+---
+{% assign project_posts = site.posts | where_exp: "item", "item.categories contains 'robotics'" %}
+{% for post in project_posts %}
+  {% include archive-single.html %}
+{% endfor %}
