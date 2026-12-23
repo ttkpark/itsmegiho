@@ -1,15 +1,11 @@
 main:
   - title: "홈"
     url: /
-  - title: "위키"
+  - title: "프로젝트"
+    url: /projects/
+  - title: "타임라인"
     url: /wiki/
   - title: "시행착오"
     url: /categories/trial/
-  - title: "SFU"
-    url: /categories/SFU_project/
-  - title: "Rust"
-    url: /categories/rust_project/
-  - title: "로봇 논문"
-    url: /categories/robotics/
   - title: "태그"
     url: /tags/

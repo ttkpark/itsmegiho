@@ -1,12 +1,14 @@
 ---
-title: "위키 목차"
+title: "타임라인"
 permalink: /wiki/
 toc: false
 ---
 
-{% assign groups = site.posts | map: "categories" | join: "," | split: "," | uniq | sort %}
-{% for c in groups %}{% assign ps = site.posts | where_exp: "p", "p.categories contains c" | sort: "date" %}
-## {{ c }} ({{ ps.size }})
-{% for p in ps %}- {{ p.date | date: "%m-%d" }} [{{ p.title }}]({{ p.url | relative_url }}){% if p.status %} {{ p.status }}{% endif %}
+날짜순 전체 기록입니다. 괄호 안은 프로젝트이고, 월별로 묶었습니다. 최신 순입니다.
+
+{% assign months = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
+{% for m in months %}
+## {{ m.name }} ({{ m.items.size }})
+{% for p in m.items %}{% assign cat = p.categories | first %}- {{ p.date | date: "%m-%d" }} {% if cat == "SFU_project" %}`SFU`{% elsif cat == "rust_project" %}`Rust`{% elsif cat == "robotics" %}`로봇`{% elsif cat == "trial" %}`시행착오`{% else %}`기타`{% endif %} [{{ p.title }}]({{ p.url | relative_url }})
 {% endfor %}
 {% endfor %}
